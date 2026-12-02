@@ -1,0 +1,182 @@
+# Test execution report
+Executed: 2026-11-13T04:18Z | Linux sandbox, Python 3.11.15 | MySQL Ver 8.0.46
+Not executed on Windows - see README 'Known limitations'.
+
+## Run A - MySQL available (DB_USER/DB_PASSWORD set)
+============================= test session starts ==============================
+platform linux -- Python 3.11.15, pytest-8.3.4, pluggy-1.7.0 -- .venv/bin/python
+rootdir: Customer_Churn_Prediction
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.14.5
+collecting ... collected 82 items
+
+tests/test_api.py::test_root PASSED                                      [  1%]
+tests/test_api.py::test_health_reports_backend_model_and_database PASSED [  2%]
+tests/test_api.py::test_predict_returns_valid_result_and_saves_history PASSED [  3%]
+tests/test_api.py::test_predict_for_known_customer_links_history PASSED  [  4%]
+tests/test_api.py::test_predict_without_total_charges_is_accepted PASSED [  6%]
+tests/test_api.py::test_predict_rejects_invalid_input[change0] PASSED    [  7%]
+tests/test_api.py::test_predict_rejects_invalid_input[change1] PASSED    [  8%]
+tests/test_api.py::test_predict_rejects_invalid_input[change2] PASSED    [  9%]
+tests/test_api.py::test_predict_rejects_invalid_input[change3] PASSED    [ 10%]
+tests/test_api.py::test_predict_rejects_invalid_input[change4] PASSED    [ 12%]
+tests/test_api.py::test_predict_rejects_invalid_input[change5] PASSED    [ 13%]
+tests/test_api.py::test_predict_rejects_invalid_input[change6] PASSED    [ 14%]
+tests/test_api.py::test_predict_rejects_invalid_input[change7] PASSED    [ 15%]
+tests/test_api.py::test_predict_rejects_missing_field PASSED             [ 17%]
+tests/test_api.py::test_customers_endpoint_with_filters_and_pagination PASSED [ 18%]
+tests/test_api.py::test_metrics_endpoint_falls_back_to_report_file PASSED [ 19%]
+tests/test_api.py::test_metrics_endpoint_uses_database_when_populated PASSED [ 20%]
+tests/test_api.py::test_prediction_still_returned_when_database_is_down PASSED [ 21%]
+tests/test_api.py::test_predict_503_when_model_missing PASSED            [ 23%]
+tests/test_data.py::test_raw_dataset_loads_with_expected_shape PASSED    [ 24%]
+tests/test_data.py::test_required_columns_present_in_order PASSED        [ 25%]
+tests/test_data.py::test_target_is_binary_yes_no PASSED                  [ 26%]
+tests/test_data.py::test_customer_ids_unique_and_not_a_feature PASSED    [ 28%]
+tests/test_data.py::test_raw_total_charges_has_11_blank_values_all_zero_tenure PASSED [ 29%]
+tests/test_data.py::test_missing_columns_raise PASSED                    [ 30%]
+tests/test_data.py::test_clean_data_handles_blank_total_charges_without_dropping_rows PASSED [ 31%]
+tests/test_data.py::test_clean_data_does_not_modify_input PASSED         [ 32%]
+tests/test_data.py::test_consistency_report_has_no_hard_violations PASSED [ 34%]
+tests/test_data.py::test_saved_clean_file_matches_pipeline_output PASSED [ 35%]
+tests/test_database.py::test_customers_load_is_idempotent_and_complete PASSED [ 36%]
+tests/test_database.py::test_customer_crud PASSED                        [ 37%]
+tests/test_database.py::test_prediction_storage_and_retrieval PASSED     [ 39%]
+tests/test_database.py::test_model_metrics_replaced_from_real_report PASSED [ 40%]
+tests/test_database.py::test_schema_sql_defines_required_tables PASSED   [ 41%]
+tests/test_database.py::test_build_url_requires_credentials PASSED       [ 42%]
+tests/test_database.py::test_check_connection_reports_failure_without_raising PASSED [ 43%]
+tests/test_database.py::test_mysql_connection_and_tables PASSED          [ 45%]
+tests/test_database.py::test_mysql_load_save_and_retrieve PASSED         [ 46%]
+tests/test_database.py::test_mysql_foreign_key_and_probability_check_enforced PASSED [ 47%]
+tests/test_frontend.py::test_page_renders[Overview Dashboard] PASSED     [ 48%]
+tests/test_frontend.py::test_page_renders[Customer Analysis] PASSED      [ 50%]
+tests/test_frontend.py::test_page_renders[Churn Prediction] PASSED       [ 51%]
+tests/test_frontend.py::test_page_renders[Model Performance] PASSED      [ 52%]
+tests/test_frontend.py::test_page_renders[Explainable AI] PASSED         [ 53%]
+tests/test_frontend.py::test_page_renders[Prediction History] PASSED     [ 54%]
+tests/test_frontend.py::test_prediction_button_uses_local_fallback PASSED [ 56%]
+tests/test_models.py::test_each_model_predicts_valid_probabilities[logistic_regression] PASSED [ 57%]
+tests/test_models.py::test_each_model_predicts_valid_probabilities[decision_tree] PASSED [ 58%]
+tests/test_models.py::test_each_model_predicts_valid_probabilities[random_forest] PASSED [ 59%]
+tests/test_models.py::test_each_model_predicts_valid_probabilities[xgboost] PASSED [ 60%]
+tests/test_models.py::test_exactly_four_models_are_trained PASSED        [ 62%]
+tests/test_models.py::test_model_serialization_roundtrip[logistic_regression] PASSED [ 63%]
+tests/test_models.py::test_model_serialization_roundtrip[decision_tree] PASSED [ 64%]
+tests/test_models.py::test_model_serialization_roundtrip[random_forest] PASSED [ 65%]
+tests/test_models.py::test_model_serialization_roundtrip[xgboost] PASSED [ 67%]
+tests/test_models.py::test_reported_metrics_match_fresh_recomputation PASSED [ 68%]
+tests/test_models.py::test_selection_uses_cv_only_and_matches_stored_choice PASSED [ 69%]
+tests/test_models.py::test_training_pipeline_end_to_end_small PASSED     [ 70%]
+tests/test_models.py::test_predictor_output_structure PASSED             [ 71%]
+tests/test_models.py::test_risk_categories[0.0-Low] PASSED               [ 73%]
+tests/test_models.py::test_risk_categories[0.299-Low] PASSED             [ 74%]
+tests/test_models.py::test_risk_categories[0.3-Medium] PASSED            [ 75%]
+tests/test_models.py::test_risk_categories[0.699-Medium] PASSED          [ 76%]
+tests/test_models.py::test_risk_categories[0.7-High] PASSED              [ 78%]
+tests/test_models.py::test_risk_categories[1.0-High] PASSED              [ 79%]
+tests/test_models.py::test_risk_thresholds_configurable_and_validated PASSED [ 80%]
+tests/test_models.py::test_predictor_class_follows_threshold PASSED      [ 81%]
+tests/test_models.py::test_shap_works_for_every_model[logistic_regression] PASSED [ 82%]
+tests/test_models.py::test_shap_works_for_every_model[decision_tree] PASSED [ 84%]
+tests/test_models.py::test_shap_works_for_every_model[random_forest] PASSED [ 85%]
+tests/test_models.py::test_shap_works_for_every_model[xgboost] PASSED    [ 86%]
+tests/test_models.py::test_shap_additivity_for_selected_model PASSED     [ 87%]
+tests/test_models.py::test_top_factors_have_expected_signs PASSED        [ 89%]
+tests/test_preprocessing.py::test_prepare_xy_removes_id_and_target PASSED [ 90%]
+tests/test_preprocessing.py::test_engineered_features_values PASSED      [ 91%]
+tests/test_preprocessing.py::test_tenure_group_boundaries PASSED         [ 92%]
+tests/test_preprocessing.py::test_feature_order_is_identical_between_training_and_inference PASSED [ 93%]
+tests/test_preprocessing.py::test_column_order_of_input_does_not_change_prediction PASSED [ 95%]
+tests/test_preprocessing.py::test_scaler_is_fitted_on_training_data_only PASSED [ 96%]
+tests/test_preprocessing.py::test_unknown_category_does_not_crash PASSED [ 97%]
+tests/test_preprocessing.py::test_missing_total_charges_filled_for_inference PASSED [ 98%]
+tests/test_preprocessing.py::test_train_test_split_disjoint_stratified_complete PASSED [100%]
+
+=============================== warnings summary ===============================
+tests/test_preprocessing.py::test_unknown_category_does_not_crash
+  .../site-packages/sklearn/preprocessing/_encoders.py:242: UserWarning:
+  
+  Found unknown categories in columns [14] during transform. These unknown categories will be encoded as all zeros
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 82 passed, 1 warning in 11.06s ========================
+
+## Run B - MySQL NOT configured (as on a fresh clone)
+....................................sss................................. [ 87%]
+..........                                                               [100%]
+=============================== warnings summary ===============================
+tests/test_preprocessing.py::test_unknown_category_does_not_crash
+  .../site-packages/sklearn/preprocessing/_encoders.py:242: UserWarning:
+  
+  Found unknown categories in columns [14] during transform. These unknown categories will be encoded as all zeros
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_database.py:116: MySQL not configured (DB_USER not set) - see README, 'Database tests'
+SKIPPED [1] tests/test_database.py:122: MySQL not configured (DB_USER not set) - see README, 'Database tests'
+SKIPPED [1] tests/test_database.py:136: MySQL not configured (DB_USER not set) - see README, 'Database tests'
+79 passed, 3 skipped, 1 warning in 9.80s
+
+## Retraining verification - 2026-11-30 (Windows)
+
+Environment: project `.venv`, Python 3.11.9, scikit-learn 1.5.2, XGBoost 2.1.3.
+
+- Retrained the four existing classifiers on the unchanged stratified 80/20 split (5,634 train,
+  1,409 test; `random_state=42`), with 5-fold/3-repeat stratified CV and average-precision search.
+- Generated repeated out-of-fold training probabilities and selected per-model thresholds by
+  maximum F1. XGBoost early stopping used inner validation data from each training fold.
+- Evaluation completed for all four saved models. Learning curves, comparison tables and plots,
+  confusion matrices, classification reports, and selected-model SHAP outputs were regenerated.
+- Notebook generation completed for all six notebooks with zero cell errors.
+- Automated tests: `pytest -q -k "not mysql"` — 81 passed, 3 deselected, 1 warning in 67.96s.
+  The deselected tests are the MySQL integration tests; no live MySQL workflow was exercised.
+- The passing test warning is expected handling of an unknown category, encoded as all zeros.
+  Notebook execution emitted a non-fatal Windows ZMQ/Proactor event-loop warning.
+- A first evaluation attempt with the global Python 3.14/scikit-learn 1.8.0 interpreter failed to
+  unpickle artifacts created with scikit-learn 1.5.2 (`_RemainderColsList` missing). Evaluation
+  was rerun successfully with the project's pinned `.venv`; no incompatible artifact was accepted.
+- The completed search also emitted a non-fatal NumPy masked-array cast warning during the
+  Decision Tree search; that search completed and saved its model successfully.
+
+See `reports/metrics.json`, `reports/retraining_comparison.md`, `reports/learning_curves.csv`,
+and `reports/figures/` for the generated results.
+
+## MySQL tablespace recovery verification - 2026-11-30 (Windows)
+
+Environment: MySQL Community Server 8.0.45, configured application account, project `.venv`
+(Python 3.11.9, SQLAlchemy/MySQL Connector dependencies from `requirements.txt`).
+
+- Initial read-only diagnosis: `customer_churn_db.customers` returned MySQL error 1812;
+  `predictions` and `model_metrics` were readable. MySQL dictionary metadata reported 0 customer
+  rows and the project owner confirmed customers had never been populated. The only inbound
+  dependency was `predictions.customer_id` (`ON DELETE SET NULL`, `ON UPDATE CASCADE`), and the
+  existing prediction had `customer_id = NULL`.
+- The existing Desktop backup was present and contained the live `predictions` and
+  `model_metrics` rows, but no customers data. It was not overwritten; its SHA-256 remained
+  `8f15c91cff5a827f81eb6b41f8f98290b821a0bfe64470101eef6540d303e20d`.
+- Recreated only `customers` using its `CREATE TABLE` statement from `database/schema.sql`.
+  The resulting table is empty, InnoDB, with its primary key, all three secondary indexes, and
+  `chk_customers_tenure`. The prediction history (1 row) and model metrics (4 rows) were compared
+  before and after and were unchanged. The `predictions` table definition, including its FK and
+  indexes, was identical before and after. No database or healthy table was dropped.
+- `database.initialize_db.create_schema()` completed after repair. It now probes existing
+  project tables before `CREATE TABLE IF NOT EXISTS` and raises `MissingTablespaceError` on 1812
+  without attempting destructive repair.
+- Live, read-only API integration: `GET /health`, `/customers`, `/predictions`, and `/metrics`
+  all returned HTTP 200. Health reported database/model up; customers total 0; predictions 1;
+  metrics source `database` with 4 records.
+- `pytest -q`: 82 passed, 3 skipped, 1 expected warning in 45.23s. The skipped tests are the
+  MySQL integration tests: `customer_churn_test` does not exist. The configured user has grants
+  on that schema but cannot create schemas globally. The test fixture now refuses non-empty
+  schemas and only creates/drops project tables inside an administrator-precreated empty test DB.
+  To run those tests, an administrator must create the test DB and grant it to the test account.
+- An initial test-fixture attempt to create a randomly named schema failed with MySQL 1044 due to
+  the account's scoped privileges; no schema was created. The fixture was changed to avoid
+  requiring global database privileges, and the final full-suite run passed with those tests
+  reported as skipped rather than errors.
+- The expected test warning is sklearn encoding an unknown category as all zeros. Direct
+  PowerShell enumeration of the MySQL data directory was denied by local Windows ACLs; the
+  tablespace fault was verified through MySQL error 1812. No database files were accessed or
+  modified directly.

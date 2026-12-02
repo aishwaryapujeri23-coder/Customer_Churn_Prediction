@@ -1,0 +1,5 @@
+{
+  "selected_model": "logistic_regression",
+  "display_name": "Logistic Regression",
+  "reason": "Candidates within 0.005 of the best CV PR-AUC (0.6710): Logistic Regression, XGBoost. Among them Logistic Regression has the highest CV recall (0.5389). Selection used repeated training-set cross-validation only; the test set was not used to choose a model."
+}

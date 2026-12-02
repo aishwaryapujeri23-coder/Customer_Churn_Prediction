@@ -1,0 +1,344 @@
+{
+  "generated_at": "2026-11-13T04:12:13+00:00",
+  "threshold": 0.5,
+  "n_test": 1409,
+  "test_churn_rate": 0.2654364797728886,
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "test": {
+        "accuracy": 0.7984386089425124,
+        "precision": 0.65,
+        "recall": 0.5213903743315508,
+        "f1": 0.5786350148367952,
+        "roc_auc": 0.8420625694282983,
+        "pr_auc": 0.6361679171986422
+      },
+      "confusion_matrix": [
+        [
+          930,
+          105
+        ],
+        [
+          179,
+          195
+        ]
+      ],
+      "classification_report": {
+        "Retained": {
+          "precision": 0.8385933273219116,
+          "recall": 0.8985507246376812,
+          "f1-score": 0.8675373134328358,
+          "support": 1035.0
+        },
+        "Churned": {
+          "precision": 0.65,
+          "recall": 0.5213903743315508,
+          "f1-score": 0.5786350148367952,
+          "support": 374.0
+        },
+        "accuracy": 0.7984386089425124,
+        "macro avg": {
+          "precision": 0.7442966636609558,
+          "recall": 0.709970549484616,
+          "f1-score": 0.7230861641348155,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.7885337784089272,
+          "recall": 0.7984386089425124,
+          "f1-score": 0.7908521042952069,
+          "support": 1409.0
+        }
+      },
+      "cv": {
+        "accuracy": {
+          "mean": 0.8083085763458213,
+          "std": 0.00754661513606194
+        },
+        "precision": {
+          "mean": 0.6728028559332857,
+          "std": 0.027017596999465536
+        },
+        "recall": {
+          "mean": 0.5438127090301003,
+          "std": 0.01562986146561594
+        },
+        "f1": {
+          "mean": 0.6009359769535071,
+          "std": 0.009932180221968265
+        },
+        "roc_auc": {
+          "mean": 0.8466780316015601,
+          "std": 0.008406484484261829
+        },
+        "pr_auc": {
+          "mean": 0.6661999011598757,
+          "std": 0.01833719240311635
+        }
+      },
+      "best_params": {
+        "C": 4.5705630998014515,
+        "class_weight": null,
+        "penalty": "l1"
+      },
+      "training_time_seconds": 13.515699385000005,
+      "final_fit_time_seconds": 0.3988368511199951
+    },
+    "decision_tree": {
+      "display_name": "Decision Tree",
+      "test": {
+        "accuracy": 0.7934705464868701,
+        "precision": 0.6397306397306397,
+        "recall": 0.5080213903743316,
+        "f1": 0.5663189269746647,
+        "roc_auc": 0.8265196724276007,
+        "pr_auc": 0.6299241206493917
+      },
+      "confusion_matrix": [
+        [
+          928,
+          107
+        ],
+        [
+          184,
+          190
+        ]
+      ],
+      "classification_report": {
+        "Retained": {
+          "precision": 0.8345323741007195,
+          "recall": 0.8966183574879227,
+          "f1-score": 0.8644620400558919,
+          "support": 1035.0
+        },
+        "Churned": {
+          "precision": 0.6397306397306397,
+          "recall": 0.5080213903743316,
+          "f1-score": 0.5663189269746647,
+          "support": 374.0
+        },
+        "accuracy": 0.7934705464868701,
+        "macro avg": {
+          "precision": 0.7371315069156796,
+          "recall": 0.7023198739311272,
+          "f1-score": 0.7153904835152782,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.7828248874758722,
+          "recall": 0.7934705464868701,
+          "f1-score": 0.7853239816510807,
+          "support": 1409.0
+        }
+      },
+      "cv": {
+        "accuracy": {
+          "mean": 0.7916214474051262,
+          "std": 0.008538988956856439
+        },
+        "precision": {
+          "mean": 0.6481026344035896,
+          "std": 0.023793580145436935
+        },
+        "recall": {
+          "mean": 0.47090301003344476,
+          "std": 0.025854378715836374
+        },
+        "f1": {
+          "mean": 0.5450554042282243,
+          "std": 0.021853827392271073
+        },
+        "roc_auc": {
+          "mean": 0.8281090951695296,
+          "std": 0.011458232168381438
+        },
+        "pr_auc": {
+          "mean": 0.6295770603838697,
+          "std": 0.023445524127259493
+        }
+      },
+      "best_params": {
+        "min_samples_split": 2,
+        "min_samples_leaf": 50,
+        "max_depth": 8,
+        "criterion": "gini",
+        "class_weight": null,
+        "ccp_alpha": 0.0
+      },
+      "training_time_seconds": 12.505087957,
+      "final_fit_time_seconds": 0.06368851661682129
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "test": {
+        "accuracy": 0.7615330021291696,
+        "precision": 0.5347985347985348,
+        "recall": 0.7807486631016043,
+        "f1": 0.6347826086956522,
+        "roc_auc": 0.8447919088584049,
+        "pr_auc": 0.6512152635403898
+      },
+      "confusion_matrix": [
+        [
+          781,
+          254
+        ],
+        [
+          82,
+          292
+        ]
+      ],
+      "classification_report": {
+        "Retained": {
+          "precision": 0.9049826187717266,
+          "recall": 0.7545893719806763,
+          "f1-score": 0.8229715489989463,
+          "support": 1035.0
+        },
+        "Churned": {
+          "precision": 0.5347985347985348,
+          "recall": 0.7807486631016043,
+          "f1-score": 0.6347826086956522,
+          "support": 374.0
+        },
+        "accuracy": 0.7615330021291696,
+        "macro avg": {
+          "precision": 0.7198905767851307,
+          "recall": 0.7676690175411403,
+          "f1-score": 0.7288770788472992,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.8067222586539312,
+          "recall": 0.7615330021291696,
+          "f1-score": 0.7730193391526496,
+          "support": 1409.0
+        }
+      },
+      "cv": {
+        "accuracy": {
+          "mean": 0.7701459887376064,
+          "std": 0.012515037927745385
+        },
+        "precision": {
+          "mean": 0.5484001462290629,
+          "std": 0.017513842599660587
+        },
+        "recall": {
+          "mean": 0.762541806020067,
+          "std": 0.013708295339076405
+        },
+        "f1": {
+          "mean": 0.6379109852138578,
+          "std": 0.01595478945614473
+        },
+        "roc_auc": {
+          "mean": 0.8479270286077636,
+          "std": 0.009909534035793772
+        },
+        "pr_auc": {
+          "mean": 0.6668296406206635,
+          "std": 0.020501527485877035
+        }
+      },
+      "best_params": {
+        "n_estimators": 300,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "max_depth": 12,
+        "class_weight": "balanced"
+      },
+      "training_time_seconds": 247.783615563,
+      "final_fit_time_seconds": 1.0858895778656006
+    },
+    "xgboost": {
+      "display_name": "XGBoost",
+      "test": {
+        "accuracy": 0.8041163946061036,
+        "precision": 0.6689655172413793,
+        "recall": 0.5187165775401069,
+        "f1": 0.5843373493975904,
+        "roc_auc": 0.8477602108036891,
+        "pr_auc": 0.6676938626095847
+      },
+      "confusion_matrix": [
+        [
+          939,
+          96
+        ],
+        [
+          180,
+          194
+        ]
+      ],
+      "classification_report": {
+        "Retained": {
+          "precision": 0.839142091152815,
+          "recall": 0.9072463768115943,
+          "f1-score": 0.871866295264624,
+          "support": 1035.0
+        },
+        "Churned": {
+          "precision": 0.6689655172413793,
+          "recall": 0.5187165775401069,
+          "f1-score": 0.5843373493975904,
+          "support": 374.0
+        },
+        "accuracy": 0.8041163946061036,
+        "macro avg": {
+          "precision": 0.7540538041970972,
+          "recall": 0.7129814771758506,
+          "f1-score": 0.7281018223311072,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.7939710204339527,
+          "recall": 0.8041163946061036,
+          "f1-score": 0.7955456240408693,
+          "support": 1409.0
+        }
+      },
+      "cv": {
+        "accuracy": {
+          "mean": 0.8063555455389354,
+          "std": 0.008110717911316432
+        },
+        "precision": {
+          "mean": 0.6730075052283104,
+          "std": 0.019950236993859224
+        },
+        "recall": {
+          "mean": 0.525752508361204,
+          "std": 0.01736555850936075
+        },
+        "f1": {
+          "mean": 0.5902770076609432,
+          "std": 0.017676891325556155
+        },
+        "roc_auc": {
+          "mean": 0.8484040127097685,
+          "std": 0.007917737887934675
+        },
+        "pr_auc": {
+          "mean": 0.6717425206282626,
+          "std": 0.01938538868219153
+        }
+      },
+      "best_params": {
+        "colsample_bytree": 0.7698460661945399,
+        "learning_rate": 0.07357031542417702,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "n_estimators": 287,
+        "reg_lambda": 1.7732091590842103,
+        "scale_pos_weight": 1.0,
+        "subsample": 0.718509402281633
+      },
+      "training_time_seconds": 54.24044089,
+      "final_fit_time_seconds": 0.2051546573638916
+    }
+  },
+  "selected_model": "random_forest",
+  "selection_reason": "Candidates within 0.005 of the best CV PR-AUC (0.6717): Random Forest, XGBoost. Among them Random Forest has the highest CV recall (0.7625). Selection used training-set cross-validation only; the test set was not used to choose a model."
+}

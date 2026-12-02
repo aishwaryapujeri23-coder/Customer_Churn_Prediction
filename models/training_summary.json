@@ -1,0 +1,347 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_train": 5634,
+  "n_test": 1409,
+  "search_scoring": "average_precision",
+  "cv_protocol": {
+    "splitter": "RepeatedStratifiedKFold",
+    "n_splits": 5,
+    "n_repeats": 3,
+    "random_state": 42
+  },
+  "threshold_selection": "F1 maximized on mean repeated out-of-fold training probabilities",
+  "environment": {
+    "python": "3.11.9",
+    "scikit_learn": "1.5.2",
+    "xgboost": "2.1.3",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3"
+  },
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "best_params": {
+        "C": 2.6373339933815254,
+        "class_weight": null,
+        "penalty": "l2"
+      },
+      "search_best_cv_pr_auc": 0.6664699934179862,
+      "n_iter": 30,
+      "cv_folds": 5,
+      "cv_repeats": 3,
+      "cv": {
+        "accuracy": {
+          "mean": 0.8069458256698311,
+          "std": 0.007468951653770902
+        },
+        "precision": {
+          "mean": 0.6702478565315192,
+          "std": 0.024682556266720078
+        },
+        "recall": {
+          "mean": 0.538907469342252,
+          "std": 0.020466721502542563
+        },
+        "f1": {
+          "mean": 0.5969450535895668,
+          "std": 0.013703654746039667
+        },
+        "roc_auc": {
+          "mean": 0.8463966078864258,
+          "std": 0.007880575282393663
+        },
+        "pr_auc": {
+          "mean": 0.6664699934179862,
+          "std": 0.017378143356498284
+        }
+      },
+      "cv_train": {
+        "accuracy": {
+          "mean": 0.8096083439694551,
+          "std": 0.0023827332023005614
+        },
+        "precision": {
+          "mean": 0.6758225867756144,
+          "std": 0.005150105788716534
+        },
+        "recall": {
+          "mean": 0.5429208472686734,
+          "std": 0.007420094221758634
+        },
+        "f1": {
+          "mean": 0.6021075135813451,
+          "std": 0.006028390031449481
+        },
+        "roc_auc": {
+          "mean": 0.8510266875516275,
+          "std": 0.001965510933050154
+        },
+        "pr_auc": {
+          "mean": 0.6725025811823211,
+          "std": 0.0048869244102257
+        }
+      },
+      "threshold": 0.32475006583859883,
+      "threshold_selection": {
+        "method": "maximum F1",
+        "source": "mean probability from repeated out-of-fold training predictions",
+        "oof_f1": 0.6374570446735395,
+        "oof_predictions_per_row": 3
+      },
+      "early_stopping": {
+        "enabled": false
+      },
+      "search_time_seconds": 48.58061579999048,
+      "training_time_seconds": 58.48375610000221,
+      "final_fit_time_seconds": 0.26239657402038574
+    },
+    "decision_tree": {
+      "display_name": "Decision Tree",
+      "best_params": {
+        "min_samples_split": 5,
+        "min_samples_leaf": 50,
+        "max_depth": 8,
+        "criterion": "gini",
+        "class_weight": null,
+        "ccp_alpha": 0.0
+      },
+      "search_best_cv_pr_auc": 0.625268422888538,
+      "n_iter": 40,
+      "cv_folds": 5,
+      "cv_repeats": 3,
+      "cv": {
+        "accuracy": {
+          "mean": 0.791326990291058,
+          "std": 0.009031596569809423
+        },
+        "precision": {
+          "mean": 0.6420773310401272,
+          "std": 0.020165704681305387
+        },
+        "recall": {
+          "mean": 0.48338907469342257,
+          "std": 0.046227570521207406
+        },
+        "f1": {
+          "mean": 0.5503340921026797,
+          "std": 0.0321819698517921
+        },
+        "roc_auc": {
+          "mean": 0.8276409486921668,
+          "std": 0.010613366023296811
+        },
+        "pr_auc": {
+          "mean": 0.625268422888538,
+          "std": 0.022928443748172767
+        }
+      },
+      "cv_train": {
+        "accuracy": {
+          "mean": 0.8123446901454748,
+          "std": 0.001965110145742984
+        },
+        "precision": {
+          "mean": 0.6928614986322331,
+          "std": 0.016664922795047655
+        },
+        "recall": {
+          "mean": 0.5284280936454849,
+          "std": 0.029228358349412255
+        },
+        "f1": {
+          "mean": 0.598699460067219,
+          "std": 0.012578902308507047
+        },
+        "roc_auc": {
+          "mean": 0.8665277363297293,
+          "std": 0.0023964780563983995
+        },
+        "pr_auc": {
+          "mean": 0.6854787742034418,
+          "std": 0.005899399976899342
+        }
+      },
+      "threshold": 0.2734789052196495,
+      "threshold_selection": {
+        "method": "maximum F1",
+        "source": "mean probability from repeated out-of-fold training predictions",
+        "oof_f1": 0.6296795044438459,
+        "oof_predictions_per_row": 3
+      },
+      "early_stopping": {
+        "enabled": false
+      },
+      "search_time_seconds": 78.87137660000008,
+      "training_time_seconds": 85.34032409999054,
+      "final_fit_time_seconds": 0.1872255802154541
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "best_params": {
+        "n_estimators": 300,
+        "min_samples_leaf": 10,
+        "max_features": 0.3,
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "search_best_cv_pr_auc": 0.6657714549240947,
+      "n_iter": 25,
+      "cv_folds": 5,
+      "cv_repeats": 3,
+      "cv": {
+        "accuracy": {
+          "mean": 0.8001420013522437,
+          "std": 0.007964534452582672
+        },
+        "precision": {
+          "mean": 0.6607681478352581,
+          "std": 0.02186050645821165
+        },
+        "recall": {
+          "mean": 0.5088071348940914,
+          "std": 0.030891779285829177
+        },
+        "f1": {
+          "mean": 0.5742717769027667,
+          "std": 0.021381163639349464
+        },
+        "roc_auc": {
+          "mean": 0.8470019552994206,
+          "std": 0.009007495399020658
+        },
+        "pr_auc": {
+          "mean": 0.6657714549240947,
+          "std": 0.021898263124636334
+        }
+      },
+      "cv_train": {
+        "accuracy": {
+          "mean": 0.8330818824862598,
+          "std": 0.0028190112477977534
+        },
+        "precision": {
+          "mean": 0.7372622630953494,
+          "std": 0.005525295121357085
+        },
+        "recall": {
+          "mean": 0.5764214046822741,
+          "std": 0.01368379434480187
+        },
+        "f1": {
+          "mean": 0.6468967849139226,
+          "std": 0.008910945555851967
+        },
+        "roc_auc": {
+          "mean": 0.9008747849809995,
+          "std": 0.0015528114787633491
+        },
+        "pr_auc": {
+          "mean": 0.7634086623094494,
+          "std": 0.004022878580972302
+        }
+      },
+      "threshold": 0.3348534058251234,
+      "threshold_selection": {
+        "method": "maximum F1",
+        "source": "mean probability from repeated out-of-fold training predictions",
+        "oof_f1": 0.6396028037383178,
+        "oof_predictions_per_row": 3
+      },
+      "early_stopping": {
+        "enabled": false
+      },
+      "search_time_seconds": 971.8987355999998,
+      "training_time_seconds": 1042.6090269999986,
+      "final_fit_time_seconds": 4.738839626312256
+    },
+    "xgboost": {
+      "display_name": "XGBoost",
+      "best_params": {
+        "colsample_bytree": 0.8512420419935547,
+        "gamma": 0.25,
+        "learning_rate": 0.052388428630692416,
+        "max_depth": 3,
+        "min_child_weight": 5,
+        "n_estimators": 837,
+        "reg_alpha": 0.6407646460601925,
+        "reg_lambda": 14.055401945355063,
+        "scale_pos_weight": 1.0,
+        "subsample": 0.6326376721600961
+      },
+      "search_best_cv_pr_auc": 0.6709549499692806,
+      "n_iter": 40,
+      "cv_folds": 5,
+      "cv_repeats": 3,
+      "cv": {
+        "accuracy": {
+          "mean": 0.8071822319166295,
+          "std": 0.008914182417122957
+        },
+        "precision": {
+          "mean": 0.6768525548386104,
+          "std": 0.023568840590015967
+        },
+        "recall": {
+          "mean": 0.5246376811594203,
+          "std": 0.034473947047149435
+        },
+        "f1": {
+          "mean": 0.5903441731970812,
+          "std": 0.024438921247109786
+        },
+        "roc_auc": {
+          "mean": 0.8486536624592846,
+          "std": 0.008494255185277926
+        },
+        "pr_auc": {
+          "mean": 0.6709549499692806,
+          "std": 0.020752276848543975
+        }
+      },
+      "cv_train": {
+        "accuracy": {
+          "mean": 0.8175957351038351,
+          "std": 0.004464026917230957
+        },
+        "precision": {
+          "mean": 0.7003191087438171,
+          "std": 0.0056152910406916
+        },
+        "recall": {
+          "mean": 0.5464882943143813,
+          "std": 0.02663328951479854
+        },
+        "f1": {
+          "mean": 0.6135406238311664,
+          "std": 0.017503335185667674
+        },
+        "roc_auc": {
+          "mean": 0.8667174475634106,
+          "std": 0.005382272802598383
+        },
+        "pr_auc": {
+          "mean": 0.7033366306626152,
+          "std": 0.011577342793345402
+        }
+      },
+      "threshold": 0.32913493116696674,
+      "threshold_selection": {
+        "method": "maximum F1",
+        "source": "mean probability from repeated out-of-fold training predictions",
+        "oof_f1": 0.637028370868675,
+        "oof_predictions_per_row": 3
+      },
+      "early_stopping": {
+        "enabled": true,
+        "eval_metric": "aucpr",
+        "rounds": 40,
+        "best_iteration": 181,
+        "validation_source": "inner stratified holdout from each training fold only"
+      },
+      "search_time_seconds": 1105.710142099997,
+      "training_time_seconds": 1122.0861095,
+      "final_fit_time_seconds": 1.148791790008545
+    }
+  }
+}

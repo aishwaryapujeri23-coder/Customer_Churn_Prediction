@@ -1,0 +1,40 @@
+# Customer Churn Prediction and Analysis System
+# Pinned to the versions the project was developed and tested with (Python 3.11).
+
+# Data science
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.14.1
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Machine learning and explainability
+scikit-learn==1.5.2
+xgboost==2.1.3
+shap==0.46.0
+joblib==1.4.2
+
+# Database
+SQLAlchemy==2.0.36
+mysql-connector-python==9.1.0
+python-dotenv==1.0.1
+
+# Backend
+fastapi==0.115.6
+uvicorn==0.32.1
+pydantic==2.10.3
+httpx==0.28.1
+
+# Frontend
+streamlit==1.40.2
+plotly==5.24.1
+requests==2.32.3
+
+# Notebooks
+notebook==7.3.1
+ipykernel==6.29.5
+nbformat==5.10.4
+nbclient==0.10.1
+
+# Testing
+pytest==8.3.4

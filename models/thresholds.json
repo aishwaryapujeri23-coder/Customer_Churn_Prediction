@@ -1,0 +1,6 @@
+{
+  "logistic_regression": 0.32475006583859883,
+  "decision_tree": 0.2734789052196495,
+  "random_forest": 0.3348534058251234,
+  "xgboost": 0.32913493116696674
+}

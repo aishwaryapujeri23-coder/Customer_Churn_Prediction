@@ -1,0 +1,49 @@
+feature,mean_abs_shap
+tenure,1.086132138198121
+MonthlyCharges,0.9914660903265546
+num_services,0.46456404167719156
+InternetService_DSL,0.43671874353979495
+InternetService_Fiber optic,0.4075168682021141
+Contract_Two year,0.3248072346246654
+Contract_Month-to-month,0.2754531273847689
+TotalCharges,0.19868452108785137
+PaperlessBilling_Yes,0.17966360168036943
+tenure_group_49+,0.15791954317099202
+DeviceProtection_No internet service,0.14547734222216877
+OnlineBackup_No internet service,0.14547734222216877
+TechSupport_No internet service,0.14547734222216877
+StreamingTV_No internet service,0.14547734222216877
+OnlineSecurity_No internet service,0.14547734222216877
+InternetService_No,0.14547734222216877
+StreamingMovies_No internet service,0.14547734222216877
+MultipleLines_No,0.1376581084184554
+tenure_group_13-24,0.1359882615932114
+OnlineSecurity_Yes,0.12435750229634969
+is_autopay,0.12259017068850764
+StreamingTV_No,0.12176404316580516
+StreamingMovies_No,0.1210527846294986
+TechSupport_Yes,0.11493465659670622
+PaymentMethod_Mailed check,0.10245644043138419
+Dependents_Yes,0.09395477570825841
+tenure_group_25-48,0.09146045711974776
+OnlineSecurity_No,0.08120620087638428
+OnlineBackup_Yes,0.07813008678881223
+tenure_group_0-12,0.06816790935060728
+MultipleLines_No phone service,0.06719170474204646
+TechSupport_No,0.06660927272668404
+Contract_One year,0.06311044395905528
+has_multiple_lines,0.060655867094591864
+MultipleLines_Yes,0.060655867094591864
+StreamingTV_Yes,0.059761492018792835
+StreamingMovies_Yes,0.05877953917923466
+has_internet,0.04936926229135992
+PaymentMethod_Credit card (automatic),0.04770154490837939
+DeviceProtection_Yes,0.04625209697400973
+PaymentMethod_Bank transfer (automatic),0.03819341940364458
+SeniorCitizen,0.03772169202236733
+PhoneService_Yes,0.025736467330734036
+OnlineBackup_No,0.023311575560193417
+DeviceProtection_No,0.017347478588845652
+Partner_Yes,0.016467450257986783
+gender_Male,0.010015653271596543
+PaymentMethod_Electronic check,0.0038310187012891906
